@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import Navbar from '../components/Navbar.jsx';
+import AutoEdgeInquiry from '../components/AutoEdgeInquiry.jsx';
 
 export default function AutoEdge() {
   const { search } = useLocation();
@@ -52,12 +53,10 @@ export default function AutoEdge() {
               </article>
             ))}
           </div>
-          <div className="mt-5 flex flex-wrap gap-3">
-            <Link to="/operator?track=partner&challenge=Interested%20in%20the%20Misfit%20Auto%20Edge%20sales%20partner%20program#challenge" className="rounded-xl bg-purple-300 px-4 py-3 font-semibold text-black">Request sales partner review</Link>
-            <Link to="/operator?track=client&challenge=Interested%20in%20an%20Auto%20Edge%20dealership%20pilot#challenge" className="rounded-xl border border-purple-300/40 px-4 py-3 text-purple-200">Request dealership pilot</Link>
-          </div>
-          <p className="mt-3 text-xs text-slate-400">Requests use the existing Misfit inquiry page. Partner approval, terms, unique rep identities and payouts require separate production onboarding.</p>
+          <div className="mt-5 flex flex-wrap gap-3"><a href="#auto-edge-inquiry" className="rounded-xl bg-purple-300 px-4 py-3 font-semibold text-black">Request partner review or dealership pilot</a></div>
+          <p className="mt-3 text-xs text-slate-400">Requests use the existing Misfit inquiry service. Partner approval, terms, unique rep identities and payouts require separate production onboarding.</p>
         </section>
+        <AutoEdgeInquiry key={entry||"default"} initialKind={entry==="partner"?"partner":"dealer"} />
         <section id="auto-edge-viewer" className="scroll-mt-24 min-w-0 rounded-2xl border border-purple-400/25 bg-[#100e17] p-2 sm:p-4">
           <div className="flex flex-wrap items-center justify-between gap-3 px-2 py-3">
             <div><h2 className="text-xl font-bold">Interactive demo viewer</h2><p className="text-xs text-slate-400">Local session only · synthetic or de-identified test records</p></div>
