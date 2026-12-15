@@ -7,6 +7,7 @@ const primaryItems = [
   ['/', 'Scanner'],
   ['/signal', 'Trader'],
   ['/gaming', 'Gaming'],
+  ['/auto-edge', 'Auto Edge'],
   ['/agency', 'Agency'],
   ['/portfolio', 'Portfolio'],
   ['/competitions', 'Competitions'],
