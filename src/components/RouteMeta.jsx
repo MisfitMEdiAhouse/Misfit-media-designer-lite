@@ -3,6 +3,7 @@ import { useLocation } from 'react-router-dom';
 import { findFieldNote } from '../content/fieldNotes.js';
 
 const publicMeta = {
+  '/auto-edge': ['/auto-edge', 'Explore Misfit Auto Edge dealership service intelligence, vehicle matching, customer recovery and affiliate sales in a fictional interactive demo.'],
   '/': ['/', 'Run a free Shopify store and business website health scan. Find storefront, conversion, site-health, trust, and AI-readiness leaks.'],
   '/scrub': ['/scrub', 'Scan a Shopify store or business website and get a public-signal health score with prioritized fixes.'],
   '/agency': ['/agency', 'Misfit Mediahouse builds websites, AI intake, commerce, custom software, and managed growth systems.'],
@@ -36,6 +37,7 @@ const publicMeta = {
 const privatePaths = new Set(['/command', '/legal-os', '/heir', '/roads/admin', '/coffee/admin', '/stan-hansen']);
 
 const publicTitles = {
+  '/auto-edge': 'Misfit Auto Edge | Automotive Dealership OS Demo',
   '/': 'Misfit Mediahouse | Shopify Store Health Scanner',
   '/scrub': 'Shopify & Business Health Scan | Misfit Mediahouse',
   '/agency': 'Shopify Growth & AI Revenue Agency | Misfit Mediahouse',

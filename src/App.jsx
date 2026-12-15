@@ -4,6 +4,7 @@ import { BrowserRouter as Router, Navigate, Route, Routes, useLocation } from 'r
 import ScrollToTop from './components/ScrollToTop.jsx';
 import RouteMeta from './components/RouteMeta.jsx';
 import Home from './pages/Home.jsx';
+import AutoEdge from './pages/AutoEdge.jsx';
 import OwnerCommandCenter from './pages/OwnerCommandCenter.jsx';
 import FounderPasswordReset from './pages/FounderPasswordReset.jsx';
 import ProofPage from './pages/ProofPage.jsx';
@@ -76,6 +77,7 @@ export default function App() {
       <ScrollToTop />
       <Routes>
         <Route path="/" element={<Home />} />
+        <Route path="/auto-edge" element={<AutoEdge />} />
         <Route path="/scrub" element={<BusinessScrub />} />
         <Route path="/agency" element={<Agency />} />
         <Route path="/products" element={<Products />} />
