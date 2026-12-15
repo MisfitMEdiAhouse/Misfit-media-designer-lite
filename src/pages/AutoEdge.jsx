@@ -2,6 +2,8 @@ import { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import Navbar from '../components/Navbar.jsx';
 import AutoEdgeInquiry from '../components/AutoEdgeInquiry.jsx';
+import AutoEdgeSalesGuide from '../components/AutoEdgeSalesGuide.jsx';
+import {safeDemoTab} from '../components/autoEdgeSalesGuide.mjs';
 
 export default function AutoEdge() {
   const { search } = useLocation();
@@ -10,9 +12,12 @@ export default function AutoEdge() {
   const referred = entry === 'dealer' && params.get('ref') === 'DEMO-PARTNER-001';
   const vehicle = entry === 'vehicle' && params.get('stock') === 'AE-101';
   const initialTab = entry === 'partner' ? 'partner' : entry === 'dealer' ? 'voice' : vehicle ? 'inventory' : 'audit';
-  const demoUrl = '/auto-edge-demo.html?tab=' + initialTab;
+  const [guideTab,setGuideTab]=useState(null);
+  const activeTab=guideTab?.search===search?guideTab.tab:initialTab;
+  const demoUrl = '/auto-edge-demo.html?tab=' + activeTab;
   const [showDemo, setShowDemo] = useState(true);
   const [demoVersion, setDemoVersion] = useState(0);
+  const openGuideTab=(tab)=>{setGuideTab({search,tab:safeDemoTab(tab)});setShowDemo(true);setDemoVersion(v=>v+1);document.getElementById('auto-edge-viewer')?.scrollIntoView({behavior:'smooth',block:'start'});};
   return (
     <div className="min-h-screen overflow-x-hidden bg-black text-white">
       <Navbar />
@@ -28,6 +33,7 @@ export default function AutoEdge() {
             <a href={demoUrl} className="rounded-xl border border-purple-300/40 px-5 py-3 text-purple-200">Open full-screen demo</a>
           </div>
         </section>
+        <AutoEdgeSalesGuide key={search} initialTopic={initialTab} onOpenDemo={openGuideTab}/>
         <section className="my-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3" aria-label="Demo capabilities">
           {[
             ['Service intelligence','Analyze sample repair orders and identify review candidates.'],
@@ -65,7 +71,7 @@ export default function AutoEdge() {
               <button type="button" className="rounded-lg border border-white/15 px-3 py-2 text-sm" onClick={()=>{setDemoVersion(v=>v+1);setShowDemo(true);}}>Reset demo</button>
             </div>
           </div>
-          {showDemo && <iframe key={initialTab + demoVersion} title="Misfit Auto Edge interactive dealership sandbox" src={demoUrl} sandbox="allow-scripts allow-downloads" referrerPolicy="no-referrer" className="block w-full rounded-xl border border-white/10" style={{height:'max(1100px, 85vh)'}} />}
+          {showDemo && <iframe key={activeTab + demoVersion} title="Misfit Auto Edge interactive dealership sandbox" src={demoUrl} sandbox="allow-scripts allow-downloads" referrerPolicy="no-referrer" className="block w-full rounded-xl border border-white/10" style={{height:'max(1100px, 85vh)'}} />}
         </section>
         <p className="mt-5 text-sm text-slate-400">Production dealership integrations, real affiliate onboarding, live voice, and the full private cognitive stack are not connected to this demonstration.</p>
       </main>
