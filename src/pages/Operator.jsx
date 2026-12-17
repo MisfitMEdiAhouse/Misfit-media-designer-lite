@@ -87,27 +87,6 @@ const proof = [
     copy: 'A branded storefront with live products, checkout, fulfillment paths, and campaign attribution.',
     href: 'https://www.coffeeandajoint.co/',
   },
-  {
-    icon: Code2,
-    label: 'Enterprise AI',
-    name: 'ContextForge',
-    copy: 'Metadata-aware code generation and change governance grounded in DataHub context.',
-    href: 'https://contextforge-datahub-app.vercel.app/',
-  },
-  {
-    icon: ShieldCheck,
-    label: 'Governed agent stack',
-    name: 'Misfit AI-to-AI + Governance',
-    copy: 'Public A2A, MCP, UCP, agent discovery, trust audits, and bounded advisory action checks around a sealed private core.',
-    href: '/agents',
-  },
-  {
-    icon: Workflow,
-    label: 'Aerospace operations',
-    name: 'IALS Turbine Command',
-    copy: 'Inventory-to-repair pricing intelligence, buyer-first recovery, compliance gates, document automation and human-approved deal control.',
-    href: '/portfolio/ials-turbine-command',
-  },
 ];
 
 function cleanParam(value, limit = 180) {
@@ -228,7 +207,7 @@ export default function Operator() {
               <a href="#challenge" className="inline-flex min-h-13 items-center gap-2 rounded-full bg-white px-6 py-3.5 font-mono text-[10px] font-bold uppercase tracking-[0.13em] text-black hover:bg-cyan-300">
                 Give Misfit a live challenge <ArrowRight size={14} />
               </a>
-              <Link to="/portfolio" className="inline-flex min-h-13 items-center gap-2 rounded-full border border-white/15 px-6 py-3.5 font-mono text-[10px] font-bold uppercase tracking-[0.13em] text-slate-200 hover:border-cyan-300/50 hover:text-cyan-300">
+              <Link to="/products" className="inline-flex min-h-13 items-center gap-2 rounded-full border border-white/15 px-6 py-3.5 font-mono text-[10px] font-bold uppercase tracking-[0.13em] text-slate-200 hover:border-cyan-300/50 hover:text-cyan-300">
                 Open shipped work <ArrowUpRight size={14} />
               </Link>
             </div>
@@ -285,8 +264,8 @@ export default function Operator() {
               <div>
                 <div className="font-mono text-[10px] uppercase tracking-[0.2em] text-emerald-300">Working proof</div>
                 <h2 className="mt-5 font-display text-5xl font-bold uppercase leading-[0.88] tracking-[-0.045em] sm:text-7xl">Products beat adjectives.</h2>
-                <p className="mt-6 max-w-xl text-sm leading-7 text-slate-500">These are openable systems across acquisition, AI, marketplaces, commerce, enterprise tooling, and governed machine channels. The complete canonical portfolio stays deduplicated.</p>
-                <Link to="/portfolio" className="mt-7 inline-flex items-center gap-2 font-mono text-[10px] font-bold uppercase tracking-[0.13em] text-cyan-300">Open the full portfolio <ArrowUpRight size={13} /></Link>
+                <p className="mt-6 max-w-xl text-sm leading-7 text-slate-500">These are openable systems across acquisition, AI, marketplaces, commerce, enterprise tooling, and commercial software. Explore customer-facing products and services.</p>
+                <Link to="/products" className="mt-7 inline-flex items-center gap-2 font-mono text-[10px] font-bold uppercase tracking-[0.13em] text-cyan-300">Browse products <ArrowUpRight size={13} /></Link>
               </div>
               <div className="grid gap-3 sm:grid-cols-2">
                 {proof.map(({ icon: Icon, label, name, copy, href }) => (
