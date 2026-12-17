@@ -1,21 +1,20 @@
-import { ArrowUpRight, FlaskConical } from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
 import { useEffect } from 'react';
-import { Link } from 'react-router-dom';
 import Footer from '../components/Footer.jsx';
 import Navbar from '../components/Navbar.jsx';
 import MisfitVoiceGuide from '../components/MisfitVoiceGuide.jsx';
 import MaturityBadge from '../components/MaturityBadge.jsx';
 
 const products = [
+  {name:'Auto Edge',status:'BETA',type:'Dealership software',price:'Free demo · pilot inquiry',copy:'Explore service-to-sales opportunities, sample vehicle matching and software sales partnerships.',href:'/auto-edge'},
+  {name:'Misfit Trader',status:'BETA',type:'Market intelligence',price:'Free-first',copy:'Explore market information and paper trading. Real-money trading is not enabled here.',href:'/signal'},
+  {name:'Misfit Gaming',status:'BETA',type:'Gaming services',price:'Free discovery',copy:'Explore customer-facing gaming and server services.',href:'/gaming'},
+  {name:'Misfit Rig Radar',status:'LIVE',type:'Automotive utility',price:'Free tools',copy:'Explore vehicle calculators and configuration tools.',href:'/rig-radar'},
+  {name:'Coffee & A Joint',status:'LIVE',type:'Merchandise',price:'Shop catalog',copy:'Explore the retail apparel and accessory catalog.',href:'https://www.coffeeandajoint.co/'},
   {
     name: 'Business Health Scanner', status: 'LIVE',
     type: 'Free diagnostic', price: 'Free',
     copy: 'Public-signal scan for storefront, conversion, site health, discoverability, trust, and AI readiness.', href: '/',
-  },
-  {
-    name: 'Developer Test Drive', status: 'PROOF',
-    type: 'Agent systems lab', price: 'Free public proof',
-    copy: 'Run consequence gating, live provider discovery and verification, and Identity Signal personalization in one bounded developer flow. No consequential external action is executed.', href: '/developer-test-drive',
   },
   {
     name: 'Misfit QuoteLink', status: 'LIVE',
@@ -25,7 +24,7 @@ const products = [
   {
     name: 'Misfit AI V2', status: 'BETA',
     type: 'Flagship software', price: 'From $297/mo',
-    copy: 'Lead intake, response, qualification, follow-up, revival, booking, and revenue operations. The product is usable now while final authenticated/provider parity work remains before replacement cutover is considered complete.', href: '/misfit-ai-v2',
+    copy: 'Lead intake, response, qualification, follow-up, revival, booking, and revenue operations. Pilot access is subject to onboarding and integration review.', href: '/misfit-ai-v2',
   },
   {
     name: 'Shopify Agentic Audit', status: 'LIVE',
@@ -33,24 +32,9 @@ const products = [
     copy: 'A deeper Shopify-specific read of catalog, commerce, discovery, policy, and agent-readiness signals.', href: '/shopify-ai-audit',
   },
   {
-    name: 'A2A Agent Trust Audit', status: 'LIVE',
-    type: 'Agent diagnostic', price: 'Free first pass',
-    copy: 'Audit an Agent Card, protocol bindings, declared skills, security signals, and registry verification without executing the target agent.', href: '/a2a-agent-audit',
-  },
-  {
     name: 'ChangePacket', status: 'LIVE',
     type: 'Machine product', price: '$9 / 2,000 calls',
     copy: 'Low-token change memory for public webpages and MCP tool surfaces, with an existing hosted API and MCP interface.', href: 'https://cibcxqrqiqvzpardbdrw.supabase.co/functions/v1/deltafeed',
-  },
-  {
-    name: 'Misfit Governed Agent Fleet', status: 'LIVE',
-    type: 'Governed agent infrastructure', price: '$500 evaluation · $1,500 integration',
-    copy: 'Put bounded allow/review/block checks, human gates, and audit evidence in front of consequential agent actions. Live proof is public; private GHOSBC internals remain sealed.', href: '/agentic-governed-fleet',
-  },
-  {
-    name: 'ContextForge', status: 'PROOF',
-    type: 'Enterprise AI', price: 'Public demo',
-    copy: 'DataHub-aware code generation grounded in metadata, lineage, ownership, governance, and usage context. Working competition/product proof; broader enterprise integration is not implied.', href: 'https://contextforge-datahub-app.vercel.app/',
   },
 ];
 
@@ -63,8 +47,7 @@ export default function Products() {
         <section className="mx-auto max-w-7xl px-5 py-16 sm:py-24">
           <div className="font-mono text-xs uppercase tracking-[0.28em] text-cyan-300">Products + tools</div>
           <h1 className="mt-5 max-w-6xl font-display text-[clamp(3.3rem,10vw,7rem)] font-bold uppercase leading-[0.84] tracking-[-0.055em]">Use the tool. Buy the product. Hire the agency only when you need it.</h1>
-          <p className="mt-7 max-w-3xl text-lg leading-8 text-slate-400">A clean catalog of public products and governed integrations. Every product now carries its actual maturity—live, beta or proof—so a working demo never gets confused with a finished commercial system.</p>
-          <Link to="/frontier" className="mt-6 inline-flex items-center gap-2 rounded-full border border-fuchsia-300/25 bg-fuchsia-300/[.04] px-4 py-2 font-mono text-[10px] uppercase tracking-[.12em] text-fuchsia-200"><FlaskConical size={13}/> Research + proving ground</Link>
+          <p className="mt-7 max-w-3xl text-lg leading-8 text-slate-400">Customer-facing software and services. Demos are identified as such; production access and commercial terms are confirmed separately.</p>
         </section>
         <section className="mx-auto max-w-7xl px-5 pb-20">
           <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
