@@ -71,7 +71,7 @@ export default function MisfitAIV2() {
               <p className="mt-5 max-w-3xl leading-7 text-slate-300">
                 Misfit AI V2 is both a commercial product and inspectable proof of the systems work behind Misfit Mediahouse: lead operations, messaging workflows, AI-assisted conversations, booking logic, revenue operations and business software architecture.
               </p>
-              <a href="/portfolio" className="mt-7 inline-flex font-mono text-xs uppercase tracking-[0.15em] text-cyan-300">See the full portfolio →</a>
+              <a href="/products" className="mt-7 inline-flex font-mono text-xs uppercase tracking-[0.15em] text-cyan-300">Browse products →</a>
             </article>
 
             <article className="rounded-3xl border border-white/10 bg-white/[0.025] p-7">
