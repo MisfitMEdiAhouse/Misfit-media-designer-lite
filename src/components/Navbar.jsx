@@ -1,4 +1,4 @@
-import { BrainCircuit, ChevronDown, Cloud, Cpu, Menu, Network, ShieldCheck, X } from 'lucide-react';
+import { ChevronDown, Cpu, Menu, Network, ShieldCheck, X } from 'lucide-react';
 import { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import StanMisfitExplorer from './StanMisfitExplorer.jsx';
@@ -15,11 +15,9 @@ const primaryItems = [
 ];
 
 const misfitFamilies = [
-  { href: '/explore#cloud', label: 'Misfit Cloud', note: 'Protected control plane', icon: Cloud },
   { href: '/explore#engines', label: 'Misfit Engines', note: 'Products + revenue tools', icon: Cpu },
   { href: '/explore#governance', label: 'Misfit Governance', note: 'Public-safe decisions', icon: ShieldCheck },
   { href: '/explore#ai2ai', label: 'Misfit AI ↔ AI', note: 'Machine-facing channels', icon: Network },
-  { href: '/explore#brain', label: 'GHOSBC OS · API Brain', note: 'Sealed private core', icon: BrainCircuit },
 ];
 
 export default function Navbar() {
@@ -50,7 +48,7 @@ export default function Navbar() {
             <div className="invisible absolute left-1/2 top-full w-[680px] -translate-x-1/2 translate-y-2 rounded-3xl border border-white/10 bg-[#07090b]/95 p-3 opacity-0 shadow-2xl shadow-cyan-950/20 backdrop-blur-2xl transition duration-150 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100">
               <div className="grid grid-cols-2 gap-1">
                 {misfitFamilies.map(({ href, label, note, icon: Icon }, index) => (
-                  <a key={href} href={href} className={`flex items-start gap-3 rounded-2xl p-4 text-left normal-case tracking-normal transition hover:bg-white/[0.06] ${index === 4 ? 'col-span-2' : ''}`}>
+                  <a key={href} href={href} className={`flex items-start gap-3 rounded-2xl p-4 text-left normal-case tracking-normal transition hover:bg-white/[0.06] ${index === misfitFamilies.length - 1 ? 'col-span-2' : ''}`}>
                     <span className="rounded-xl border border-cyan-400/15 bg-cyan-400/[0.07] p-2 text-cyan-300"><Icon size={17} /></span>
                     <span><span className="block font-display text-base font-semibold text-white">{label}</span><span className="mt-1 block text-[11px] leading-5 text-slate-600">{note}</span></span>
                   </a>
@@ -93,8 +91,8 @@ export default function Navbar() {
               </Link>
               <div className="grid grid-cols-2 gap-1 border-t border-white/5 pt-2">
                 {misfitFamilies.map(({ href, label, icon: Icon }, index) => (
-                  <a key={href} href={href} onClick={() => setMobileOpen(false)} className={`flex min-h-[74px] flex-col justify-between rounded-xl p-3 text-[9px] leading-4 text-slate-400 hover:bg-white/5 hover:text-cyan-300 ${index === 4 ? 'col-span-2 min-h-11 flex-row items-center' : ''}`}>
-                    <Icon size={15} className="shrink-0 text-cyan-300" /><span className={index === 4 ? 'ml-3 flex-1' : 'mt-3'}>{label}</span>
+                  <a key={href} href={href} onClick={() => setMobileOpen(false)} className={`flex min-h-[74px] flex-col justify-between rounded-xl p-3 text-[9px] leading-4 text-slate-400 hover:bg-white/5 hover:text-cyan-300 ${index === misfitFamilies.length - 1 ? 'col-span-2 min-h-11 flex-row items-center' : ''}`}>
+                    <Icon size={15} className="shrink-0 text-cyan-300" /><span className={index === misfitFamilies.length - 1 ? 'ml-3 flex-1' : 'mt-3'}>{label}</span>
                   </a>
                 ))}
               </div>
