@@ -1,62 +1,9 @@
 User-agent: *
 Allow: /
-Allow: /.well-known/ucp
-Allow: /.well-known/agent-card.json
-Allow: /agents.md
-Allow: /llms.txt
 Disallow: /command
+Disallow: /command-reset
 Disallow: /legal-os
 Disallow: /heir
 Disallow: /roads/admin
-
-User-agent: GPTBot
-Allow: /.well-known/ucp
-Allow: /.well-known/agent-card.json
-Allow: /agents.md
-Allow: /llms.txt
-Disallow: /command
-Disallow: /legal-os
-Disallow: /heir
-Disallow: /roads/admin
-
-User-agent: Google-Extended
-Allow: /.well-known/ucp
-Allow: /.well-known/agent-card.json
-Allow: /agents.md
-Allow: /llms.txt
-Disallow: /command
-Disallow: /legal-os
-Disallow: /heir
-Disallow: /roads/admin
-
-User-agent: ClaudeBot
-Allow: /.well-known/ucp
-Allow: /.well-known/agent-card.json
-Allow: /agents.md
-Allow: /llms.txt
-Disallow: /command
-Disallow: /legal-os
-Disallow: /heir
-Disallow: /roads/admin
-
-User-agent: Applebot-Extended
-Allow: /.well-known/ucp
-Allow: /.well-known/agent-card.json
-Allow: /agents.md
-Allow: /llms.txt
-Disallow: /command
-Disallow: /legal-os
-Disallow: /heir
-Disallow: /roads/admin
-
-User-agent: CCBot
-Allow: /.well-known/ucp
-Allow: /.well-known/agent-card.json
-Allow: /agents.md
-Allow: /llms.txt
-Disallow: /command
-Disallow: /legal-os
-Disallow: /heir
-Disallow: /roads/admin
-
+Disallow: /coffee/admin
 Sitemap: https://misfitmediahouse.com/sitemap.xml

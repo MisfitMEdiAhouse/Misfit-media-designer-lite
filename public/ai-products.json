@@ -3,6 +3,46 @@
   "canonical_url": "https://misfitmediahouse.com/",
   "products": [
     {
+      "name": "Business Health Scanner",
+      "url": "https://misfitmediahouse.com/",
+      "availability": "Free diagnostic"
+    },
+    {
+      "name": "Auto Edge",
+      "url": "https://misfitmediahouse.com/auto-edge",
+      "availability": "Free sandbox; pilot inquiry"
+    },
+    {
+      "name": "QuoteLink",
+      "url": "https://misfitmediahouse.com/quotelink",
+      "availability": "Product information"
+    },
+    {
+      "name": "Misfit AI",
+      "url": "https://misfitmediahouse.com/misfit-ai-v2",
+      "availability": "Onboarding required"
+    },
+    {
+      "name": "Misfit Trader",
+      "url": "https://misfitmediahouse.com/signal",
+      "availability": "Market information and paper trading"
+    },
+    {
+      "name": "Misfit Gaming",
+      "url": "https://misfitmediahouse.com/gaming",
+      "availability": "Customer-facing gaming services"
+    },
+    {
+      "name": "Misfit Rig Radar",
+      "url": "https://misfitmediahouse.com/rig-radar",
+      "availability": "Vehicle utilities"
+    },
+    {
+      "name": "Agency",
+      "url": "https://misfitmediahouse.com/agency",
+      "availability": "Commercial services"
+    },
+    {
       "id": "changepacket",
       "name": "ChangePacket",
       "category": "agent_web_memory",
@@ -11,16 +51,11 @@
       "mcp_url": "https://cibcxqrqiqvzpardbdrw.supabase.co/functions/v1/changepacket-mcp",
       "openapi_url": "https://cibcxqrqiqvzpardbdrw.supabase.co/functions/v1/deltafeed/openapi.json",
       "free_tier": "25 calls/day",
-      "paid_offer": {"price_usd": 9, "credits": 2000},
+      "paid_offer": {
+        "price_usd": 9,
+        "credits": 2000
+      },
       "checkout_url": "https://buy.stripe.com/bJe8wP0sa52mfd02B28ww0p"
-    },
-    {
-      "id": "contextforge",
-      "name": "ContextForge",
-      "category": "metadata_aware_codegen",
-      "status": "public_clean_room",
-      "demo_url": "https://contextforge-datahub-app.vercel.app/",
-      "repository_url": "https://github.com/MisfitMEdiAhouse/contextforge-datahub"
     }
   ]
 }

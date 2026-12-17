@@ -5,80 +5,426 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/proof", "destination": "/portfolio", "permanent": true },
-    { "source": "/snapsite", "destination": "/quotelink", "permanent": true },
-    { "source": "/roads", "destination": "/rig-radar", "permanent": true },
-    { "source": "/roads-garage", "destination": "/rig-radar", "permanent": true },
-    { "source": "/coffee-admin", "destination": "/coffee/admin", "permanent": false },
-    { "source": "/tyler", "destination": "/tyler-ward", "permanent": true },
-    { "source": "/caj-live", "destination": "https://www.coffeeandajoint.co/", "permanent": true },
-    { "source": "/caj-live.html", "destination": "https://www.coffeeandajoint.co/", "permanent": true },
-    { "source": "/coffeeandjoint", "destination": "https://www.coffeeandajoint.co/", "permanent": true },
-    { "source": "/egnyte", "destination": "/stan-hansen", "permanent": false }
+    {
+      "source": "/snapsite",
+      "destination": "/quotelink",
+      "permanent": true
+    },
+    {
+      "source": "/roads",
+      "destination": "/rig-radar",
+      "permanent": true
+    },
+    {
+      "source": "/roads-garage",
+      "destination": "/rig-radar",
+      "permanent": true
+    },
+    {
+      "source": "/coffee-admin",
+      "destination": "/coffee/admin",
+      "permanent": false
+    },
+    {
+      "source": "/tyler",
+      "destination": "/tyler-ward",
+      "permanent": true
+    },
+    {
+      "source": "/caj-live",
+      "destination": "https://www.coffeeandajoint.co/",
+      "permanent": true
+    },
+    {
+      "source": "/caj-live.html",
+      "destination": "https://www.coffeeandajoint.co/",
+      "permanent": true
+    },
+    {
+      "source": "/coffeeandjoint",
+      "destination": "https://www.coffeeandajoint.co/",
+      "permanent": true
+    },
+    {
+      "source": "/frontier",
+      "destination": "/products",
+      "permanent": false
+    },
+    {
+      "source": "/field-notes",
+      "destination": "/products",
+      "permanent": false
+    },
+    {
+      "source": "/field-notes/:slug",
+      "destination": "/products",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio",
+      "destination": "/products",
+      "permanent": false
+    },
+    {
+      "source": "/competitions",
+      "destination": "/products",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio/competitions",
+      "destination": "/products",
+      "permanent": false
+    },
+    {
+      "source": "/developer-test-drive",
+      "destination": "/products",
+      "permanent": false
+    },
+    {
+      "source": "/agentic-governed-fleet",
+      "destination": "/products",
+      "permanent": false
+    },
+    {
+      "source": "/agent-provider-scorecard",
+      "destination": "/products",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio/ials-turbine-command",
+      "destination": "/products",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio/agentic-governed-fleet",
+      "destination": "/products",
+      "permanent": false
+    },
+    {
+      "source": "/agents",
+      "destination": "/products",
+      "permanent": false
+    },
+    {
+      "source": "/a2a-agent-audit",
+      "destination": "/products",
+      "permanent": false
+    },
+    {
+      "source": "/agent-evaluation-lab",
+      "destination": "/products",
+      "permanent": false
+    },
+    {
+      "source": "/identity-signal",
+      "destination": "/products",
+      "permanent": false
+    },
+    {
+      "source": "/stan-hansen",
+      "destination": "/products",
+      "permanent": false
+    },
+    {
+      "source": "/egnyte",
+      "destination": "/products",
+      "permanent": false
+    },
+    {
+      "source": "/proof",
+      "destination": "/products",
+      "permanent": false
+    },
+    {
+      "source": "/enterprise-ai",
+      "destination": "/products",
+      "permanent": false
+    },
+    {
+      "source": "/explore",
+      "destination": "/products",
+      "permanent": false
+    },
+    {
+      "source": "/kingston-crypto",
+      "destination": "/products",
+      "permanent": false
+    },
+    {
+      "source": "/kingston-crypto.html",
+      "destination": "/products",
+      "permanent": false
+    },
+    {
+      "source": "/egnyte-tour",
+      "destination": "/products",
+      "permanent": false
+    },
+    {
+      "source": "/egnyte-tour.html",
+      "destination": "/products",
+      "permanent": false
+    },
+    {
+      "source": "/misfit-oracle-auditions",
+      "destination": "/products",
+      "permanent": false
+    },
+    {
+      "source": "/misfit-oracle-auditions.html",
+      "destination": "/products",
+      "permanent": false
+    }
   ],
   "rewrites": [
-    { "source": "/auto-edge", "destination": "/" },
-    { "source": "/kingston-crypto", "destination": "/kingston-crypto.html" },
-    { "source": "/scrub", "destination": "/" },
-    { "source": "/agency", "destination": "/" },
-    { "source": "/products", "destination": "/" },
-    { "source": "/explore", "destination": "/" },
-    { "source": "/frontier", "destination": "/" },
-    { "source": "/operator", "destination": "/" },
-    { "source": "/competitions", "destination": "/" },
-    { "source": "/field-notes", "destination": "/" },
-    { "source": "/field-notes/:slug", "destination": "/" },
-    { "source": "/portfolio", "destination": "/" },
-    { "source": "/portfolio/ials-turbine-command", "destination": "/" },
-    { "source": "/portfolio/golden-essence", "destination": "/" },
-    { "source": "/portfolio/golden-essence/about", "destination": "/" },
-    { "source": "/portfolio/golden-essence/services", "destination": "/" },
-    { "source": "/portfolio/golden-essence/policies", "destination": "/" },
-    { "source": "/portfolio/golden-essence/contact", "destination": "/" },
-    { "source": "/portfolio/golden-essence-mobile", "destination": "/" },
-    { "source": "/portfolio/agentic-governed-fleet", "destination": "/" },
-    { "source": "/developer-test-drive", "destination": "/" },
-    { "source": "/agentic-governed-fleet", "destination": "/" },
-    { "source": "/agent-provider-scorecard", "destination": "/" },
-    { "source": "/agents", "destination": "/" },
-    { "source": "/command", "destination": "/" },
-    { "source": "/legal-os", "destination": "/" },
-    { "source": "/command-reset", "destination": "/" },
-    { "source": "/heir", "destination": "/" },
-    { "source": "/shopify-ai-audit", "destination": "/" },
-    { "source": "/a2a-agent-audit", "destination": "/" },
-    { "source": "/agent-evaluation-lab", "destination": "/" },
-    { "source": "/identity-signal", "destination": "/" },
-    { "source": "/stan-hansen", "destination": "/" },
-    { "source": "/signal", "destination": "/" },
-    { "source": "/worldforge", "destination": "/" },
-    { "source": "/gta", "destination": "/gta.html" },
-    { "source": "/gaming", "destination": "/gaming.html" },
-    { "source": "/enterprise-ai", "destination": "/" },
-    { "source": "/creator-commerce", "destination": "/" },
-    { "source": "/misfit-ai-v2", "destination": "/" },
-    { "source": "/rig-radar", "destination": "/" },
-    { "source": "/roads/admin", "destination": "/" },
-    { "source": "/coffee/admin", "destination": "/" },
-    { "source": "/tyler-ward", "destination": "/" },
-    { "source": "/quotelink", "destination": "/" }
+    {
+      "source": "/auto-edge",
+      "destination": "/"
+    },
+    {
+      "source": "/scrub",
+      "destination": "/"
+    },
+    {
+      "source": "/agency",
+      "destination": "/"
+    },
+    {
+      "source": "/products",
+      "destination": "/"
+    },
+    {
+      "source": "/operator",
+      "destination": "/"
+    },
+    {
+      "source": "/portfolio/golden-essence",
+      "destination": "/"
+    },
+    {
+      "source": "/portfolio/golden-essence/about",
+      "destination": "/"
+    },
+    {
+      "source": "/portfolio/golden-essence/services",
+      "destination": "/"
+    },
+    {
+      "source": "/portfolio/golden-essence/policies",
+      "destination": "/"
+    },
+    {
+      "source": "/portfolio/golden-essence/contact",
+      "destination": "/"
+    },
+    {
+      "source": "/portfolio/golden-essence-mobile",
+      "destination": "/"
+    },
+    {
+      "source": "/command",
+      "destination": "/"
+    },
+    {
+      "source": "/legal-os",
+      "destination": "/"
+    },
+    {
+      "source": "/command-reset",
+      "destination": "/"
+    },
+    {
+      "source": "/heir",
+      "destination": "/"
+    },
+    {
+      "source": "/shopify-ai-audit",
+      "destination": "/"
+    },
+    {
+      "source": "/signal",
+      "destination": "/"
+    },
+    {
+      "source": "/worldforge",
+      "destination": "/"
+    },
+    {
+      "source": "/gta",
+      "destination": "/gta.html"
+    },
+    {
+      "source": "/gaming",
+      "destination": "/gaming.html"
+    },
+    {
+      "source": "/creator-commerce",
+      "destination": "/"
+    },
+    {
+      "source": "/misfit-ai-v2",
+      "destination": "/"
+    },
+    {
+      "source": "/rig-radar",
+      "destination": "/"
+    },
+    {
+      "source": "/roads/admin",
+      "destination": "/"
+    },
+    {
+      "source": "/coffee/admin",
+      "destination": "/"
+    },
+    {
+      "source": "/tyler-ward",
+      "destination": "/"
+    },
+    {
+      "source": "/quotelink",
+      "destination": "/"
+    }
   ],
   "headers": [
-    { "source": "/auto-edge-demo", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }, { "key": "Content-Security-Policy", "value": "frame-ancestors 'self'" }] },
-    { "source": "/auto-edge-demo.html", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }, { "key": "Content-Security-Policy", "value": "frame-ancestors 'self'" }] },
-    { "source": "/.well-known/ucp", "headers": [{ "key": "Content-Type", "value": "application/json; charset=utf-8" }] },
-    { "source": "/.well-known/api-catalog", "headers": [{ "key": "Content-Type", "value": "application/linkset+json; profile=\"https://www.rfc-editor.org/info/rfc9727\"; charset=utf-8" }, { "key": "Cache-Control", "value": "public, max-age=300" }] },
-    { "source": "/agent-evaluation-lab", "headers": [{ "key": "Link", "value": "</.well-known/api-catalog>; rel=\"api-catalog\"; type=\"application/linkset+json\", </agent-evaluation-lab.openapi.yaml>; rel=\"service-desc\"; type=\"application/yaml\", </.well-known/agent-evaluation-lab.json>; rel=\"service-meta\"; type=\"application/json\"" }] },
-    { "source": "/stan-hansen", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive, nosnippet" }] },
-    { "source": "/egnyte", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive, nosnippet" }] },
-    { "source": "/command", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive, nosnippet" }] },
-    { "source": "/legal-os", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive, nosnippet" }, { "key": "Cache-Control", "value": "private, no-store" }] },
-    { "source": "/command-reset", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive, nosnippet" }, { "key": "Cache-Control", "value": "private, no-store" }] },
-    { "source": "/heir", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive, nosnippet" }] },
-    { "source": "/kingston-crypto", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive, nosnippet" }, { "key": "Cache-Control", "value": "private, no-store" }] },
-    { "source": "/roads/admin", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow,noarchive,nosnippet" }] },
-    { "source": "/coffee/admin", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive, nosnippet" }, { "key": "Cache-Control", "value": "private, no-store" }] },
-    { "source": "/coffee-restored", "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }] },
-    { "source": "/(.*)", "headers": [{ "key": "X-Content-Type-Options", "value": "nosniff" }, { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }, { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }] }
+    {
+      "source": "/auto-edge-demo",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "frame-ancestors 'self'"
+        }
+      ]
+    },
+    {
+      "source": "/auto-edge-demo.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "frame-ancestors 'self'"
+        }
+      ]
+    },
+    {
+      "source": "/.well-known/ucp",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/json; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/command",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive, nosnippet"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "private, no-store"
+        }
+      ]
+    },
+    {
+      "source": "/legal-os",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive, nosnippet"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "private, no-store"
+        }
+      ]
+    },
+    {
+      "source": "/command-reset",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive, nosnippet"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "private, no-store"
+        }
+      ]
+    },
+    {
+      "source": "/heir",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive, nosnippet"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "private, no-store"
+        }
+      ]
+    },
+    {
+      "source": "/roads/admin",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow,noarchive,nosnippet"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "private, no-store"
+        }
+      ]
+    },
+    {
+      "source": "/coffee/admin",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive, nosnippet"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "private, no-store"
+        }
+      ]
+    },
+    {
+      "source": "/coffee-restored",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        }
+      ]
+    }
   ]
 }
