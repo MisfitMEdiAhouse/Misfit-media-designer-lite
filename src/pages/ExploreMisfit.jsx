@@ -1,7 +1,5 @@
 import {
   ArrowUpRight,
-  BrainCircuit,
-  Cloud,
   Cpu,
   FlaskConical,
   LockKeyhole,
@@ -17,16 +15,6 @@ import Footer from '../components/Footer.jsx';
 import Navbar from '../components/Navbar.jsx';
 
 const families = [
-  {
-    id: 'cloud',
-    icon: Cloud,
-    name: 'Misfit Cloud',
-    label: 'Protected control plane',
-    copy: 'The owner-facing home for canonical assets, runtime state, health, approvals, fulfillment, telemetry, and recovery.',
-    href: '/command',
-    action: 'Owner access',
-    tone: 'cyan',
-  },
   {
     id: 'engines',
     icon: Cpu,
@@ -67,16 +55,6 @@ const families = [
     action: 'Enter the proving ground',
     tone: 'fuchsia',
   },
-  {
-    id: 'brain',
-    icon: BrainCircuit,
-    name: 'GHOSBC OS · API Brain',
-    label: 'Private cognitive core',
-    copy: 'The protected reasoning and policy kernel behind Misfit-controlled systems. Outside agents receive sanitized decisions—not raw prompts, secrets, policy tables, or reconstruction material.',
-    href: '/agents#private-core',
-    action: 'View the boundary',
-    tone: 'fuchsia',
-  },
 ];
 
 const toneClasses = {
@@ -95,7 +73,7 @@ const revenueRail = [
 
 export default function ExploreMisfit() {
   useEffect(() => {
-    document.title = 'Explore Misfit | Cloud, Engines, Governance + AI-to-AI';
+    document.title = 'Explore Misfit | Engines, Governance + AI-to-AI';
   }, []);
 
   return (
@@ -108,7 +86,7 @@ export default function ExploreMisfit() {
           <div className="relative mx-auto max-w-7xl px-5 py-20 text-center sm:py-28">
             <div className="font-mono text-[10px] uppercase tracking-[0.28em] text-cyan-300 sm:text-xs">Explore Misfit</div>
             <h1 className="mx-auto mt-6 max-w-6xl font-display text-[clamp(3.4rem,10vw,8.2rem)] font-bold uppercase leading-[0.8] tracking-[-0.065em]">One house.<span className="block text-cyan-300">Every engine has a job.</span></h1>
-            <p className="mx-auto mt-7 max-w-3xl text-base leading-7 text-slate-400 sm:text-xl sm:leading-8">The public sees a clean set of products and outcomes. Misfit Cloud runs the estate. Misfit Governance controls risk. AI-to-AI channels distribute the work. The GHOSBC core stays sealed.</p>
+            <p className="mx-auto mt-7 max-w-3xl text-base leading-7 text-slate-400 sm:text-xl sm:leading-8">Explore public products, governance demonstrations and AI-to-AI capabilities. Private operating systems and proprietary reasoning stay behind authenticated boundaries.</p>
             <div className="mt-8 flex flex-wrap justify-center gap-3">
               <Link to="/" className="inline-flex items-center gap-2 rounded-full bg-cyan-300 px-5 py-3 font-mono text-[10px] font-bold uppercase tracking-[0.14em] text-black sm:px-7">Scan a business <ScanSearch size={14} /></Link>
               <Link to="/products" className="inline-flex items-center gap-2 rounded-full border border-white/15 px-5 py-3 font-mono text-[10px] font-bold uppercase tracking-[0.14em] text-slate-200 sm:px-7">Browse products <ArrowUpRight size={14} /></Link>
