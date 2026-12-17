@@ -45,12 +45,6 @@ const proof = [
     copy: 'Direct-to-consumer storefront with live products, checkout, attribution, and a distinct branded shopping experience.',
     href: 'https://www.coffeeandajoint.co/',
   },
-  {
-    name: 'IALS Turbine Command',
-    type: 'Custom business system',
-    copy: 'Aerospace aftermarket operating system with 94 repair-price rows, 22 inventory matches, deal controls, and transaction workflows.',
-    href: '/portfolio/ials-turbine-command',
-  },
 ];
 
 const startingOffers = [
@@ -183,7 +177,7 @@ export default function Agency() {
               </a>
             ))}
           </div>
-          <a href="/portfolio" className="mt-7 inline-flex items-center gap-2 font-mono text-xs font-bold uppercase tracking-[0.14em] text-cyan-300">See the full portfolio <ArrowRight size={14} /></a>
+          <a href="/products" className="mt-7 inline-flex items-center gap-2 font-mono text-xs font-bold uppercase tracking-[0.14em] text-cyan-300">Browse products <ArrowRight size={14} /></a>
         </section>
 
         <section className="border-y border-white/10 bg-white/[0.018]">
@@ -279,7 +273,7 @@ export default function Agency() {
             </div>
             <div className="flex flex-wrap gap-3">
               <a href={links.snapsite_starter} target="_blank" rel="noreferrer" className="inline-flex rounded-full bg-black px-6 py-3 font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-white">Start the $297 site</a>
-              <a href={email ? `mailto:${email}?subject=Misfit%20Agency%20Project` : '/portfolio'} className="inline-flex rounded-full border border-black/25 px-6 py-3 font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-black">Talk to Misfit</a>
+              <a href={email ? `mailto:${email}?subject=Misfit%20Agency%20Project` : '/products'} className="inline-flex rounded-full border border-black/25 px-6 py-3 font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-black">Talk to Misfit</a>
             </div>
           </div>
         </section>
